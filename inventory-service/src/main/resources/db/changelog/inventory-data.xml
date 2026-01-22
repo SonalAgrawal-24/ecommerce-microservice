@@ -1,0 +1,6 @@
+<changeSet id="inventory-data" author="sonal">
+    <loadData
+            tableName="inventory_batch"
+            file="classpath:data/inventory.csv"
+            separator=","/>
+</changeSet>

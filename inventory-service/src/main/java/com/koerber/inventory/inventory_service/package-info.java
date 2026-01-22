@@ -1,0 +1,1 @@
+package com.koerber.inventory.inventory_service;

@@ -1,0 +1,6 @@
+<changeSet id="order-data" author="sonal">
+    <loadData
+            tableName="orders"
+            file="classpath:data/orders.csv"
+            separator=","/>
+</changeSet>
